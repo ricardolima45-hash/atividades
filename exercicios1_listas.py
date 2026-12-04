@@ -18,6 +18,6 @@ for numero in numeros:
 print(f"Lista: {numeros}")
 print(f"Quantidade de pares: {pares}")
 print(f"Quantidade de ímpares: {impares}")
-
+""
 
 
